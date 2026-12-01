@@ -1,7 +1,7 @@
 # Approach:
 # Interval DP: dp[l][r] stores the maximum score the current player
 # can get from piles[l:r+1]. Try taking either the left or right pile.
-# Compare Alice's score against the remaining total to determine the winner
+# Compare Alice's score against the remaining total to determine the winner.
 #
 # Time: O(n^2)
 # Space: O(n^2)
